@@ -50,6 +50,9 @@ Then try `/undertone setup` to pick a theme and layout with a live preview. `/un
 
 Works on **macOS, Linux and Windows**. Requires a Claude Code build with mod support.
 
+> [!IMPORTANT]
+> **Buttons need Claude Code's fullscreen layout.** Claude Code only passes mouse clicks on to plugins in fullscreen. Without it, everything still draws, but `[ copy ]`, `[ reply ]`, `[ more ]`, `+` and the other buttons do nothing when clicked. To turn it on, add `"tui": "fullscreen"` to `~/.claude/settings.json` (or pick it in `/config`), then restart Claude Code. Without fullscreen, `/undertone copy`, `/undertone copy code`, `/undertone save` and `/undertone save code` still work.
+
 ## What you get
 
 ### Bubbles and time
@@ -190,7 +193,7 @@ When a picture explains better than prose, Claude can draw one, and undertone dr
     <td><img src="docs/footnotes.png" alt="A sentence with two superscript marks, and their notes under a short rule"></td>
     <td><img src="docs/footnote-hover.png" alt="Pointing at a footnote mark lights the mark and its note together"></td>
   </tr></table>
-- **Copy without the mouse**: `/undertone copy` copies the last reply, `/undertone copy code` its last code block; `/undertone save` and `/undertone save code` save them to `~/Downloads`.
+- **Copy without the mouse** (or outside Claude Code's fullscreen layout, where clicks don't reach buttons): `/undertone copy` copies the last reply, `/undertone copy code` its last code block; `/undertone save` and `/undertone save code` save them to `~/Downloads`.
 
 ### Like a chat app
 
